@@ -1,0 +1,8 @@
+--- a/reflect/SKILL.md
++++ b/reflect/SKILL.md
+@@ -14,4 +14,4 @@
+ 
+ Present Accepted (problem, proposal, skill), Rejected (reason) and Backlog, and wait for approval before editing any skill.
+ 
+-Never edit a skill under `plugins/cache/`. Before approval, show its destination, `.cursor/skills/<skill>/` or `~/.cursor/skills/<skill>/`. After approval, copy the skill folder there and edit the copy. Never open a PR or push.
++Never edit a generated skill under `.opencode/pstack/skills/`; a rebuild replaces it. Before approval, show its destination: a project skill under `.opencode/skills/<skill>/`, a global skill under `~/.config/opencode/skills/<skill>/`, or an adapter patch under `adapter/pstack-opencode/patches/`. After approval, write the copy or patch and edit it. Never open a PR or push.

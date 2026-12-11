@@ -1,0 +1,11 @@
+{
+  "upstream_url": "https://github.com/cursor/plugins.git",
+  "source_kind": "clone",
+  "source_path": "https://github.com/cursor/plugins.git",
+  "ref": "main",
+  "commit": "8b41f6814e682e6c9614ab8537724a0dc72bdc3a",
+  "synced_at": "2026-12-11T03:39:58Z",
+  "files": 643,
+  "skills": 60,
+  "playbooks": 22
+}

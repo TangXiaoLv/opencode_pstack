@@ -1,0 +1,524 @@
+{
+  "adapter": "pstack-opencode",
+  "adapter_version": "1.0.0",
+  "generated_at": "2026-12-11T03:56:21.548Z",
+  "upstream": {
+    "url": "https://github.com/cursor/plugins.git",
+    "ref": "main",
+    "commit": "8b41f6814e682e6c9614ab8537724a0dc72bdc3a",
+    "synced_at": "2026-12-11T03:39:58Z",
+    "files": 643,
+    "skills": 60,
+    "playbooks": 22
+  },
+  "counts": {
+    "vendor_files": 644,
+    "skill_ids": 60,
+    "generated_skill_files": 605,
+    "generated_docs_files": 18,
+    "playbooks": 22,
+    "patches": 17,
+    "agents": 10,
+    "commands": 35
+  },
+  "skills": [
+    {
+      "id": "architect",
+      "skill_sha256": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0",
+      "generated_sha256": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0",
+      "generated": true
+    },
+    {
+      "id": "arena",
+      "skill_sha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053",
+      "generated_sha256": "e17edcb72d15dc12a057d52abf4c89e58601077ac2ca1ab3960f51a410cd7e0d",
+      "generated": true
+    },
+    {
+      "id": "automate-me",
+      "skill_sha256": "ffdb2db6d56b29518f50837d4e5d9194034bb3a767d77eb76efe82351ab1489c",
+      "generated_sha256": "cf6bd4cd963b414e692bfd96624132cf0ed68ce525b40f8d466050f6299e50ea",
+      "generated": true
+    },
+    {
+      "id": "benchmark-checklist",
+      "skill_sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
+      "generated_sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
+      "generated": true
+    },
+    {
+      "id": "blast-radius",
+      "skill_sha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
+      "generated_sha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
+      "generated": true
+    },
+    {
+      "id": "bro",
+      "skill_sha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+      "generated_sha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+      "generated": true
+    },
+    {
+      "id": "correct",
+      "skill_sha256": "e347045d00c967a0b831ef883cc6ac79d21329aa10b5968637df95de7febf0ba",
+      "generated_sha256": "e347045d00c967a0b831ef883cc6ac79d21329aa10b5968637df95de7febf0ba",
+      "generated": true
+    },
+    {
+      "id": "create-formal-verification-skill",
+      "skill_sha256": "30ef0ac27612ecd16fdc081112113221d673053cef3f8603db11932193861211",
+      "generated_sha256": "30ef0ac27612ecd16fdc081112113221d673053cef3f8603db11932193861211",
+      "generated": true
+    },
+    {
+      "id": "create-verification-skill",
+      "skill_sha256": "d353973547bf8ad8977eca645f4cd4feaed0d32f4b43d1448f906b0a76c4d694",
+      "generated_sha256": "3e7e6c4528131d56f365fd26382de0bac885a5179b792bbf576c1b33bd7d8737",
+      "generated": true
+    },
+    {
+      "id": "figure-it-out",
+      "skill_sha256": "30693f2510b111128a6bae0d0ac35f97d972a30c0b84364dc87290b9fdc3b699",
+      "generated_sha256": "55fe8f2fb9c9065c1f474a0b215ad97dc3033fa6ac8a6a440310718141191d21",
+      "generated": true
+    },
+    {
+      "id": "how",
+      "skill_sha256": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
+      "generated_sha256": "9e3212b3183d107d389f34e737e4885386ceba758ecb37411fc19ca66e08e04f",
+      "generated": true
+    },
+    {
+      "id": "in-your-own-words",
+      "skill_sha256": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad",
+      "generated_sha256": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad",
+      "generated": true
+    },
+    {
+      "id": "interrogate",
+      "skill_sha256": "3f3c2e9b8cf6b180dba9f32a4aff85e5691b09805232468e37a0ba45437a9984",
+      "generated_sha256": "1b6c4b145146aab02defeac60e0aa33877053d1f3de511f66d71fc1dd3376f39",
+      "generated": true
+    },
+    {
+      "id": "ketchup",
+      "skill_sha256": "f2923ffd14f6fc778f75a47aaed1f317fb5fd00b5701ca769d6446c74106dead",
+      "generated_sha256": "f2923ffd14f6fc778f75a47aaed1f317fb5fd00b5701ca769d6446c74106dead",
+      "generated": true
+    },
+    {
+      "id": "ketchup-video",
+      "skill_sha256": "027aed9a01adf208aeac3a134f47d12f7c1e42d6fea03095aedc2bae58cdcfd1",
+      "generated_sha256": "027aed9a01adf208aeac3a134f47d12f7c1e42d6fea03095aedc2bae58cdcfd1",
+      "generated": true
+    },
+    {
+      "id": "maintain-formal-verification-skill",
+      "skill_sha256": "0c96f54293542d3818b68754562b338073958781a9684454611dca37592e2d2c",
+      "generated_sha256": "0c96f54293542d3818b68754562b338073958781a9684454611dca37592e2d2c",
+      "generated": true
+    },
+    {
+      "id": "maintain-verification-skill",
+      "skill_sha256": "515c0eaa054b3f6be1b1fb06f2c2f173c80fddb58bbcac57576f89c479bc68e8",
+      "generated_sha256": "272eb0b92be4cbb455c927852a06a53667f1d7194272a3512928021c4531f0b0",
+      "generated": true
+    },
+    {
+      "id": "make-bot-ui",
+      "skill_sha256": "ad19d0bc6764287ec08c2521701974e7dac941f72e4d0fe81a24f4614494586f",
+      "generated_sha256": "8bba287ae2fb0cb9ad07bb2ec48622546c7198b84942cada68b3090bed22b947",
+      "generated": true
+    },
+    {
+      "id": "no-comments",
+      "skill_sha256": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54",
+      "generated_sha256": "7f7adf74080624dc3eb5b2b77abcfebef019e9d022e21507d7f8f6a29a4657d3",
+      "generated": true
+    },
+    {
+      "id": "no-prose",
+      "skill_sha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+      "generated_sha256": "66adce423c325441d9ad5ae9e0d10f959fadb64821ae3db77dfc23aebd16a70a",
+      "generated": true
+    },
+    {
+      "id": "poteto-help",
+      "skill_sha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
+      "generated_sha256": "7dde78a4dcaf52f7ed259b070ecbc6e69aa146c52402f35f6b811d2c4c11680d",
+      "generated": true
+    },
+    {
+      "id": "poteto-mode",
+      "skill_sha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
+      "generated_sha256": "17daabe055351095e340e9822066b5658cb758d0c3e97ac9cfe6ab21b88326f7",
+      "generated": true
+    },
+    {
+      "id": "principle-attack-the-premise",
+      "skill_sha256": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480",
+      "generated_sha256": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480",
+      "generated": true
+    },
+    {
+      "id": "principle-boundary-discipline",
+      "skill_sha256": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48",
+      "generated_sha256": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48",
+      "generated": true
+    },
+    {
+      "id": "principle-build-the-lever",
+      "skill_sha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac",
+      "generated_sha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac",
+      "generated": true
+    },
+    {
+      "id": "principle-encode-lessons-in-structure",
+      "skill_sha256": "228963799189f481827d6f28065f278bc2008ffa37030b1234cbd5814d36b9e9",
+      "generated_sha256": "228963799189f481827d6f28065f278bc2008ffa37030b1234cbd5814d36b9e9",
+      "generated": true
+    },
+    {
+      "id": "principle-exhaust-the-design-space",
+      "skill_sha256": "2de83d99f93f60ec6313455b0bc9aa9f0bfb93dd59f414f403691322db00d4db",
+      "generated_sha256": "2de83d99f93f60ec6313455b0bc9aa9f0bfb93dd59f414f403691322db00d4db",
+      "generated": true
+    },
+    {
+      "id": "principle-experience-first",
+      "skill_sha256": "58903529d733b1c1a7c9ccf127d45ef3c7d0d9f0b81164a4dc6b80efe6f2912b",
+      "generated_sha256": "58903529d733b1c1a7c9ccf127d45ef3c7d0d9f0b81164a4dc6b80efe6f2912b",
+      "generated": true
+    },
+    {
+      "id": "principle-explain-the-number",
+      "skill_sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
+      "generated_sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
+      "generated": true
+    },
+    {
+      "id": "principle-fix-root-causes",
+      "skill_sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
+      "generated_sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
+      "generated": true
+    },
+    {
+      "id": "principle-foundational-thinking",
+      "skill_sha256": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820",
+      "generated_sha256": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820",
+      "generated": true
+    },
+    {
+      "id": "principle-guard-the-context-window",
+      "skill_sha256": "af0b9dd70b43628ce4a59a4d332e9d9ad055084e460f430e7a757495c627e81a",
+      "generated_sha256": "af0b9dd70b43628ce4a59a4d332e9d9ad055084e460f430e7a757495c627e81a",
+      "generated": true
+    },
+    {
+      "id": "principle-laziness-protocol",
+      "skill_sha256": "1be6e7a435f26a75a76eb848b9c3d611b9977d0f5822361753244da25ca3ca45",
+      "generated_sha256": "1be6e7a435f26a75a76eb848b9c3d611b9977d0f5822361753244da25ca3ca45",
+      "generated": true
+    },
+    {
+      "id": "principle-make-operations-idempotent",
+      "skill_sha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
+      "generated_sha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
+      "generated": true
+    },
+    {
+      "id": "principle-migrate-callers-then-delete-legacy-apis",
+      "skill_sha256": "580ad9bb1a0994ecb924321ba49efc38a2f85c64e22c76fb133f57a78272a2e6",
+      "generated_sha256": "580ad9bb1a0994ecb924321ba49efc38a2f85c64e22c76fb133f57a78272a2e6",
+      "generated": true
+    },
+    {
+      "id": "principle-minimize-reader-load",
+      "skill_sha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
+      "generated_sha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
+      "generated": true
+    },
+    {
+      "id": "principle-model-the-domain",
+      "skill_sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
+      "generated_sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
+      "generated": true
+    },
+    {
+      "id": "principle-never-block-on-the-human",
+      "skill_sha256": "05030a7a083c337676f793881b4e93cd218e8f1dd676529f56e6ac1d3efb8d1f",
+      "generated_sha256": "05030a7a083c337676f793881b4e93cd218e8f1dd676529f56e6ac1d3efb8d1f",
+      "generated": true
+    },
+    {
+      "id": "principle-outcome-oriented-execution",
+      "skill_sha256": "10eb91633aa570355ba4bb37088fcade2b22e498df7a58edc749e65bc5a78e2d",
+      "generated_sha256": "10eb91633aa570355ba4bb37088fcade2b22e498df7a58edc749e65bc5a78e2d",
+      "generated": true
+    },
+    {
+      "id": "principle-prove-it-works",
+      "skill_sha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
+      "generated_sha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
+      "generated": true
+    },
+    {
+      "id": "principle-redesign-from-first-principles",
+      "skill_sha256": "170e0a658783e43fee8ec5a8c2422a4abb8f69cef621dd1819a95910b8207034",
+      "generated_sha256": "170e0a658783e43fee8ec5a8c2422a4abb8f69cef621dd1819a95910b8207034",
+      "generated": true
+    },
+    {
+      "id": "principle-separate-before-serializing-shared-state",
+      "skill_sha256": "2e5625d686b657e0b607c329fd8043bf50261b808239308fe4c6776e2817e95a",
+      "generated_sha256": "2e5625d686b657e0b607c329fd8043bf50261b808239308fe4c6776e2817e95a",
+      "generated": true
+    },
+    {
+      "id": "principle-sequence-verifiable-units",
+      "skill_sha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
+      "generated_sha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
+      "generated": true
+    },
+    {
+      "id": "principle-subtract-before-you-add",
+      "skill_sha256": "8c93bb9d1a7f38e2ef37655d93f0e790fa59903105af3d500cc8a663ebe45f3f",
+      "generated_sha256": "8c93bb9d1a7f38e2ef37655d93f0e790fa59903105af3d500cc8a663ebe45f3f",
+      "generated": true
+    },
+    {
+      "id": "principle-test-behavior-not-implementation",
+      "skill_sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
+      "generated_sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
+      "generated": true
+    },
+    {
+      "id": "principle-type-system-discipline",
+      "skill_sha256": "9cd1ce345bc9d666c73c64c89c89164217b659aa4c4dde5600cbbe6f6e775461",
+      "generated_sha256": "9cd1ce345bc9d666c73c64c89c89164217b659aa4c4dde5600cbbe6f6e775461",
+      "generated": true
+    },
+    {
+      "id": "recall",
+      "skill_sha256": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
+      "generated_sha256": "3b972afd333e238e69b5e561b04eda63d611d627c9a5e89399a9e24dc0a4e3d2",
+      "generated": true
+    },
+    {
+      "id": "reflect",
+      "skill_sha256": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
+      "generated_sha256": "83a25a9cbc1380339444a454781ebf18dcd1761f319734fbb24410895cf3e4b4",
+      "generated": true
+    },
+    {
+      "id": "reframe",
+      "skill_sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "generated_sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+      "generated": true
+    },
+    {
+      "id": "setup-pstack",
+      "skill_sha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea",
+      "generated_sha256": "0676c0ccccc799287280c3216a8a3b87a59baffb741a17c17fdbfdd3b37952fd",
+      "generated": true
+    },
+    {
+      "id": "sharpen",
+      "skill_sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
+      "generated_sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
+      "generated": true
+    },
+    {
+      "id": "show-me-your-work",
+      "skill_sha256": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde",
+      "generated_sha256": "d709a813cc551a268e456deb0265d201cd512f34d675fb62d44b92860dcc854b",
+      "generated": true
+    },
+    {
+      "id": "statechart",
+      "skill_sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+      "generated_sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+      "generated": true
+    },
+    {
+      "id": "swarm",
+      "skill_sha256": "8558089df5320e4ddf61126ca3d638404341584c8307dd6d20f8984e5ae3bbd1",
+      "generated_sha256": "5a92b888f806fae62205c44cc997a53829dc1bcf3a1fceddf2bccfea9c5967d7",
+      "generated": true
+    },
+    {
+      "id": "tdd",
+      "skill_sha256": "eeb868e2dfebee528d730a67d7b17498fac4bb85dec2e38bc5c5176aca4d5d2f",
+      "generated_sha256": "eeb868e2dfebee528d730a67d7b17498fac4bb85dec2e38bc5c5176aca4d5d2f",
+      "generated": true
+    },
+    {
+      "id": "teach",
+      "skill_sha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
+      "generated_sha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
+      "generated": true
+    },
+    {
+      "id": "technical-writing",
+      "skill_sha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14",
+      "generated_sha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14",
+      "generated": true
+    },
+    {
+      "id": "typescript-best-practices",
+      "skill_sha256": "ec1dac086d3708e5940d45d250c30a37dd953b4e3cb2ca0692f5851d7a039e27",
+      "generated_sha256": "ec1dac086d3708e5940d45d250c30a37dd953b4e3cb2ca0692f5851d7a039e27",
+      "generated": true
+    },
+    {
+      "id": "unslop",
+      "skill_sha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
+      "generated_sha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
+      "generated": true
+    },
+    {
+      "id": "why",
+      "skill_sha256": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
+      "generated_sha256": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
+      "generated": true
+    }
+  ],
+  "patches": [
+    {
+      "file": "patches/0001-arena.patch",
+      "sha256": "16d3a922f586271f9e66e45637de824d64caecb389bc5de5f5271f95d4eb714e"
+    },
+    {
+      "file": "patches/0002-automate-me.patch",
+      "sha256": "1a33bc377f34ce4ef952d888a7adf7f7196c0a8872bd24d261e5e00d22a5e525"
+    },
+    {
+      "file": "patches/0003-create-verification-skill.patch",
+      "sha256": "946fe0ce226125a1598a1d31281a9dfbfbfa27fd34c027f0ae5eb19ea791be20"
+    },
+    {
+      "file": "patches/0004-figure-it-out.patch",
+      "sha256": "773e761b646c710a4161584c4c8c252439a08bdf9766fe3b1b8952ea1f6cc245"
+    },
+    {
+      "file": "patches/0005-how.patch",
+      "sha256": "61ad8b5728e2f7b6108fc587b5d8c3d3b12e92f96b38944c0a68a813f5f3eab6"
+    },
+    {
+      "file": "patches/0006-interrogate.patch",
+      "sha256": "b29241e7461ca739444e88648f5b92de2d8f3cb96cce7d050e371072b5150058"
+    },
+    {
+      "file": "patches/0007-maintain-verification-skill.patch",
+      "sha256": "f1632feb57fdef3462ff02df5dcd2b83d41a5c0656b918b0021ed68bed041f20"
+    },
+    {
+      "file": "patches/0008-make-bot-ui.patch",
+      "sha256": "7024e39484c1b85b22e72248a5f6d2df531794f85a55330a901c948087186d57"
+    },
+    {
+      "file": "patches/0009-no-comments.patch",
+      "sha256": "9010089430fc27bbbe018a33a0f4cb9aae3811024a61e359c689c26b28af6171"
+    },
+    {
+      "file": "patches/0010-no-prose.patch",
+      "sha256": "4f6a7255c325581d552db1e557d53672ccc8c66831063e2a311b30fed016116e"
+    },
+    {
+      "file": "patches/0011-poteto-help.patch",
+      "sha256": "1e80c0da9a53b30f733de1530a34fa9933d81cf41a83d7fb1586b3c5f1abd7f1"
+    },
+    {
+      "file": "patches/0012-poteto-mode.patch",
+      "sha256": "7fff467abf2542570233563311fc28b24bb9fbeecb62d1e6f44fc019be3bf98b"
+    },
+    {
+      "file": "patches/0013-recall.patch",
+      "sha256": "6f85607543eb62faee00a5ecbad7052ba4035421d7f02c438f4474caec3f00dd"
+    },
+    {
+      "file": "patches/0014-reflect.patch",
+      "sha256": "5432df052a2372c1cc5b84e90d11374a0b1432296a988888011fcd9e91808492"
+    },
+    {
+      "file": "patches/0015-setup-pstack.patch",
+      "sha256": "2085dc2a1377f92fe51dfcad0667e757cb86bb7775a632f56f69642c15e26f0f"
+    },
+    {
+      "file": "patches/0016-show-me-your-work.patch",
+      "sha256": "deeb93acf276369581114a970b5e002f8bd64747a2b75fa5710da1d0bb30c6d4"
+    },
+    {
+      "file": "patches/0017-swarm.patch",
+      "sha256": "010744d4087cf7010f7ca40f986e9741bdcd0337741898da993a4615045d46aa"
+    }
+  ],
+  "agents": [
+    "comment-sicko",
+    "poteto-agent",
+    "poteto-readonly",
+    "poteto-review-seat-1",
+    "poteto-review-seat-2",
+    "poteto-review-seat-3",
+    "poteto-runner",
+    "poteto-seat-1",
+    "poteto-seat-2",
+    "poteto-seat-3"
+  ],
+  "commands": [
+    "architect",
+    "arena",
+    "automate-me",
+    "benchmark-checklist",
+    "blast-radius",
+    "bro",
+    "correct",
+    "create-formal-verification-skill",
+    "create-verification-skill",
+    "figure-it-out",
+    "how",
+    "in-your-own-words",
+    "interrogate",
+    "ketchup-video",
+    "ketchup",
+    "maintain-formal-verification-skill",
+    "maintain-verification-skill",
+    "no-comments",
+    "no-prose",
+    "poteto-help",
+    "poteto-mode",
+    "recall",
+    "reflect",
+    "reframe",
+    "setup-pstack",
+    "sharpen",
+    "show-me-your-work",
+    "statechart",
+    "swarm",
+    "tdd",
+    "teach",
+    "technical-writing",
+    "typescript-best-practices",
+    "unslop",
+    "why"
+  ],
+  "mappings": [
+    "cursor-to-opencode.md",
+    "dependencies.md"
+  ],
+  "config": ".opencode/opencode.jsonc",
+  "generated": {
+    "skills": ".opencode/pstack/skills",
+    "docs": ".opencode/pstack/docs",
+    "agents": ".opencode/agents",
+    "commands": ".opencode/commands"
+  },
+  "not_migrated": [
+    "Cursor Automations and the Benny automation pack (cursor-only)",
+    "Cursor Bugbot (no bundled equivalent; PR review threads still triaged)",
+    "Cursor Custom Modes (use the poteto-runner agent for the session)",
+    "Cursor /loop (bounded in-session iteration only)",
+    "Cursor cloud agents (use local git worktrees)",
+    "cursor-team-kit deslop/control-ui/control-cli (external, optional)"
+  ]
+}
