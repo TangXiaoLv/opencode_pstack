@@ -1,0 +1,41 @@
+{
+  "name": "pstack-opencode-runtime",
+  "adapter_version": "1.0.0",
+  "generated_at": "2026-12-11T07:00:03.870Z",
+  "upstream": {
+    "url": "https://github.com/cursor/plugins.git",
+    "ref": "main",
+    "commit": "8b41f6814e682e6c9614ab8537724a0dc72bdc3a",
+    "synced_at": "2026-12-11T03:39:58Z",
+    "files": 643,
+    "skills": 60,
+    "playbooks": 22
+  },
+  "counts": {
+    "files": 233,
+    "bytes": 948562,
+    "skills": 60,
+    "agents": 10,
+    "commands": 35
+  },
+  "install": "cp -R runtime/.opencode /path/to/project/",
+  "requires": {
+    "opencode": "2.0.10 or later",
+    "experimental_todo": true
+  },
+  "trimmed": [
+    "statechart/scripts/test/ (development test corpus)",
+    "*.test.ts and *test-helper.ts under skills",
+    "statechart/scripts/package.json test script and fast-check devDependency",
+    "docs/guide/images/ (guide text kept)",
+    ".DS_Store, logs, node_modules"
+  ],
+  "kept_for_completeness": [
+    "all 60 SKILL.md files and runtime scripts",
+    "all 10 agents and 35 commands",
+    "docs/guide markdown for poteto-help links",
+    "pstack/agents and pstack/automations reference copies for docs links",
+    "pstack/README.md and LICENSE"
+  ],
+  "full_snapshot": "vendor/pstack-upstream/ in the adapter package"
+}

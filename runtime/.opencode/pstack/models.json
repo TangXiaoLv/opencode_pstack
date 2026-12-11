@@ -1,0 +1,20 @@
+{
+  "budget": "large (xhigh)",
+  "updated_at": null,
+  "roles": {
+    "code": "inherit-parent",
+    "arena-1": "inherit-parent",
+    "arena-2": "inherit-parent",
+    "arena-3": "inherit-parent",
+    "review-1": "inherit-parent",
+    "review-2": "inherit-parent",
+    "review-3": "inherit-parent",
+    "swarm-workers": "inherit-parent",
+    "judgment-and-prose": "inherit-parent"
+  },
+  "notes": [
+    "Values are provider/model or provider/model#variant, or inherit-parent.",
+    "Applied to agent frontmatter by the setup-pstack skill.",
+    "This file is the human-readable record. The agent files hold the runtime values."
+  ]
+}

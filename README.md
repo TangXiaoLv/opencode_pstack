@@ -4,6 +4,20 @@ An OpenCode-native adaptation of the official Cursor Pstack (`pstack` 0.15.51, u
 
 This package is self-contained. Start OpenCode from this directory to try it, or copy its contents into a project root to install it there.
 
+## Copyable slim runtime
+
+For a project-ready version, use `runtime/.opencode`. It is 1.5 MB, has 60 skills, 10 agents, and 35 commands, and contains no development test corpus or guide images.
+
+```sh
+cp -R runtime/.opencode /path/to/your-project/
+```
+
+`runtime/` is directly committable. Paseo worktrees created from that commit get `.opencode` automatically. Rebuild it with:
+
+```sh
+scripts/pstack/build-runtime.sh
+```
+
 ```text
 .
 ├── .opencode/                  OpenCode runtime artifacts
